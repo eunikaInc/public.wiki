@@ -45,7 +45,7 @@ ssh-keygen -t ecdsa -b 256 -C ${メールアドレス} -f ~/.ssh/id_rsa
 ssh-keygen -lf ~/.ssh/id_rsa
 
 # …すると、以下のように「ECDSA256Bit」である旨が表示される。
-# 256 SHA256:xxxxxxxxxxxxxxxxxxxxxxxxx hoge@eunika.jp (ECDSA)
+# 256 SHA256:xxxxxxxxxxxxxxxxxxxxxxxxx hoge@hoge.jp (ECDSA)
 
 # 3) 公開鍵を表示してコピー
 cat ~/.ssh/id_rsa.pub
